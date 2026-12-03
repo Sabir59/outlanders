@@ -14,8 +14,7 @@ Everything (pages, admin, gallery, uploads, membership applications) lives in Po
    | Variable | Value |
    |---|---|
    | `OWNER_EMAIL` | the client's or your sign-in email |
-   | `OWNER_PASSWORD_HASH` | output of `node scripts/hash-password.mjs "<password>"`. Paste as is: **no** `\$` escaping in Vercel's dashboard (that's only for `.env` files). Use a real password, not `admin`: the site is public. |
-   | `SESSION_SECRET` | 32+ random characters, e.g. `node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"` |
+   | `OWNER_PASSWORD` | the sign-in password, typed as is. Use a real one (12+ characters), not `admin`: the site is public. Vercel stores it encrypted. |
    | `NEXT_PUBLIC_WHATSAPP_NUMBER` | the club's number, digits only (`923001234567`). Empty = WhatsApp buttons say "not available yet". |
    | `NEXT_PUBLIC_SITE_URL` | optional. Without it, the project's production address (`https://<project>.vercel.app`) is used; set it once a custom domain is added. |
 4. **Deploy.** Then check:
@@ -23,7 +22,7 @@ Everything (pages, admin, gallery, uploads, membership applications) lives in Po
    - `/sign-in` → `/admin` lists the seeded hikes and products
    - upload a photo in `/admin?tab=gallery` and Save; reload; it's still there
    - publish a text change in `/edit`; it shows on the live page
-5. **Changing a `NEXT_PUBLIC_*` value** needs a redeploy (Deployments → ⋯ → Redeploy). Server values (`OWNER_*`, `SESSION_SECRET`) apply to new requests after a redeploy too.
+5. **Changing a `NEXT_PUBLIC_*` value** needs a redeploy (Deployments → ⋯ → Redeploy). Server values (`OWNER_*`) apply to new requests after a redeploy too.
 
 **Free-plan fit (re-check current limits on vercel.com/pricing and neon.com/pricing):**
 - Images are served as stored (`images.unoptimized`), so Vercel's image-optimisation quota isn't used. Site photos are WebP ≤ 200 KB (`assets/photos`, 1.5 MB in total), and uploads are shrunk to WebP ≤ 200 KB in the browser. The server refuses anything larger, well under Vercel's 4.5 MB request limit.
@@ -52,8 +51,9 @@ Everything (pages, admin, gallery, uploads, membership applications) lives in Po
 | `NEXT_PUBLIC_WHATSAPP_NUMBER` | **build arg** | The club's number, digits only, international format (`923001234567`). Empty = the WhatsApp buttons say "not available yet". It's public by nature, because it appears in every wa.me link. |
 | `DATABASE_URL` | runtime, **required** | `postgres://outlanders:<password>@db:5432/outlanders`. Tables are created on first use (forward-only migrations in `lib/db/migrations.ts`). |
 | `OWNER_EMAIL` | runtime, **required** | The one person who can sign in to the editor. |
-| `OWNER_PASSWORD_HASH` | runtime, **required** | Output of `node scripts/hash-password.mjs "<password>"` (scrypt). Changing the password means generating a new hash and restarting. In a `.env*` file that Next loads (e.g. `.env.local`), escape every `$` as `\$`. Docker Compose v2 also interpolates `env_file` values, so in `.env.production` write each `$` as `$$`. Check with `docker compose config` before the first start. |
-| `SESSION_SECRET` | runtime, **required** | 32+ random characters. Rotating it signs the owner out. |
+| `OWNER_PASSWORD` | runtime, **required** | The sign-in password, as typed. Changing it (and restarting) signs the owner out. |
+| `OWNER_PASSWORD_HASH` | runtime, optional | Use instead of `OWNER_PASSWORD` to keep the plain password off the server: `node scripts/hash-password.mjs "<password>"`. Wins when both are set. In `.env*` files escape each `$` (`\$` for Next, `$$` for Compose). |
+| `SESSION_SECRET` | runtime, optional | Signs the session cookie. Unset = derived from the password and `DATABASE_URL` (`lib/auth/secret.ts`). |
 | `DATA_DIR` | runtime | Only used without `DATABASE_URL` (local development). With a database, uploads (`media_files`) and card photos (`card_photos`, personal data) are tables, so the database backup covers them. Uploads are WebP ≤ 200 KB, shrunk in the browser. |
 
 The server refuses to start in production if any **required** value is missing. `next build` doesn't need them.
@@ -68,7 +68,7 @@ The server refuses to start in production if any **required** value is missing. 
    `docker build --build-arg NEXT_PUBLIC_SITE_URL=https://<domain> --build-arg NEXT_PUBLIC_WHATSAPP_NUMBER=<digits> -t outlanders:<git-sha> .`
 4. Next to `docker-compose.yml`, create two files. Never commit them.
    - `.env.db`: `POSTGRES_USER=outlanders`, `POSTGRES_PASSWORD=<random>`, `POSTGRES_DB=outlanders`.
-   - `.env.production`: `DATABASE_URL=postgres://outlanders:<same password>@db:5432/outlanders`, plus `OWNER_EMAIL`, `OWNER_PASSWORD_HASH` and `SESSION_SECRET`.
+   - `.env.production`: `DATABASE_URL=postgres://outlanders:<same password>@db:5432/outlanders`, plus `OWNER_EMAIL` and `OWNER_PASSWORD`.
 5. Run `APP_TAG=<git-sha> docker compose up -d`. Then check two things:
    - `curl https://<domain>/api/health` returns `{"ok":true}`.
    - `https://<domain>/sign-in` lets the owner in, `/edit` opens the editor, and `/admin` lists the seeded hikes and products.

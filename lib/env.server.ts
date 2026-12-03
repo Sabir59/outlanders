@@ -17,16 +17,21 @@ const serverEnvSchema = z
     DATABASE_URL: optional,
     /** The one person who can sign in to the page editor. */
     OWNER_EMAIL: optional.pipe(z.email().transform((email) => email.toLowerCase()).optional()),
-    /** `node scripts/hash-password.mjs` output: scrypt$N$r$p$salt$hash. */
+    /** The owner's password as typed (simplest: set it in the host's dashboard, which keeps it encrypted). */
+    OWNER_PASSWORD: optional,
+    /** Or a hash instead (`node scripts/hash-password.mjs "<password>"`): scrypt$N$r$p$salt$hash. Wins over OWNER_PASSWORD. */
     OWNER_PASSWORD_HASH: optional.pipe(z.string().startsWith("scrypt$").optional()),
-    /** Signs the owner's session cookie. At least 32 random characters; rotating it signs the owner out. */
+    /** Optional: signs the owner's session cookie. Unset → derived from the password and database (lib/auth/secret.ts). */
     SESSION_SECRET: optional.pipe(z.string().min(32).optional()),
   })
   .superRefine((env, context) => {
     // `next build` runs as production without the server's secrets; the running server must have them.
     if (env.NODE_ENV !== "production" || env.NEXT_PHASE === "phase-production-build") return;
-    for (const key of ["DATABASE_URL", "OWNER_EMAIL", "OWNER_PASSWORD_HASH", "SESSION_SECRET"] as const) {
+    for (const key of ["DATABASE_URL", "OWNER_EMAIL"] as const) {
       if (!env[key]) context.addIssue({ code: "custom", path: [key], message: `${key} is required in production` });
+    }
+    if (!env.OWNER_PASSWORD && !env.OWNER_PASSWORD_HASH) {
+      context.addIssue({ code: "custom", path: ["OWNER_PASSWORD"], message: "OWNER_PASSWORD is required in production" });
     }
   });
 

@@ -290,3 +290,49 @@ describe("owner login and publishing", () => {
     expect((await publish(json("http://localhost/api/pages", { slug: "home", data: seedPages.home }))).status).toBe(401);
   });
 });
+
+describe("plain OWNER_PASSWORD, no SESSION_SECRET (the simple setup)", () => {
+  beforeAll(() => {
+    vi.resetModules();
+    vi.stubEnv("OWNER_EMAIL", "owner@outlanders.pk");
+    vi.stubEnv("OWNER_PASSWORD", PASSWORD);
+    vi.stubEnv("OWNER_PASSWORD_HASH", "");
+    vi.stubEnv("SESSION_SECRET", "");
+  });
+
+  afterAll(() => {
+    vi.unstubAllEnvs();
+    vi.resetModules();
+  });
+
+  it("signs in with the typed password only", async () => {
+    const { checkOwnerCredentials } = await import("@/lib/auth/dal");
+    expect(await checkOwnerCredentials("owner@outlanders.pk", PASSWORD)).toBe(true);
+    expect(await checkOwnerCredentials("owner@outlanders.pk", `${PASSWORD} `)).toBe(false);
+    expect(await checkOwnerCredentials("someone@else.pk", PASSWORD)).toBe(false);
+  });
+
+  it("derives a stable session key that changes with the password", async () => {
+    const { sessionSecret } = await import("@/lib/auth/secret");
+    const key = sessionSecret()!;
+    expect(key).toMatch(/^[\w-]{43}$/);
+    expect(sessionSecret()).toBe(key);
+    const token = createToken(key, Date.now());
+    expect(readToken(token, key, Date.now())).toMatchObject({ sub: "owner" });
+
+    vi.resetModules();
+    vi.stubEnv("OWNER_PASSWORD", "a different password");
+    const { sessionSecret: changed } = await import("@/lib/auth/secret");
+    expect(readToken(token, changed()!, Date.now())).toBeNull();
+  });
+
+  it("production needs a password, but not a hash or SESSION_SECRET", async () => {
+    vi.resetModules();
+    vi.stubEnv("NODE_ENV", "production");
+    vi.stubEnv("DATABASE_URL", "postgres://u:p@localhost:5432/db");
+    await expect(import("@/lib/env.server")).resolves.toBeDefined();
+    vi.resetModules();
+    vi.stubEnv("OWNER_PASSWORD", "");
+    await expect(import("@/lib/env.server")).rejects.toThrow(/OWNER_PASSWORD is required/);
+  });
+});

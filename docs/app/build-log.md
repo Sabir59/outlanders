@@ -425,3 +425,18 @@ Checks:
 - e2e `builder-blocks` updated to upload the WebP and expect a 400 for a large JPEG. Not run.
 - Not run: anything against Postgres (none available; no hosted services from here); the membership form's photo compression in a browser (same function as the gallery's, and its route is tested).
 Commit: skipped (owner: "ignore git for now")
+
+## 2026-12-03: Simpler owner sign-in setup
+Owner: the hash script was too much setup. Changes:
+- `OWNER_PASSWORD` (typed as is) is now enough. It's compared in constant time.
+- `OWNER_PASSWORD_HASH` still works and wins when both are set.
+- `SESSION_SECRET` is optional. When it's unset, `lib/auth/secret.ts` derives the signing key (HMAC) from the password, email and `DATABASE_URL`, so changing the password signs the owner out.
+- Production now requires `DATABASE_URL`, `OWNER_EMAIL`, and `OWNER_PASSWORD` or `OWNER_PASSWORD_HASH`.
+- Updated `deployment.md` (both env tables) and `.env.example`.
+
+Checks:
+- tsc ✓ · eslint ✓ · vitest 151/151 ✓.
+- New tests: a plain-password sign-in; a derived key that's stable and changes with the password; the production env check.
+- The first full run had two membership tests hit the 5 s cold-import timeout. They passed alone and in the full re-run, with no changes.
+
+Commit: skipped (owner: "ignore git for now").
