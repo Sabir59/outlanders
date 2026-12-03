@@ -1,0 +1,53 @@
+{
+  "section": "prototype",
+  "file": "trekking hiking",
+  "fileKey": "CfCcFx7gB2w6bjjnSBOocW",
+  "exportedWith": "Figma AI Bridge Executor (scripts/export-design.mjs)",
+  "exportedAt": "2026-11-25T16:30:35.044Z",
+  "flows": [],
+  "screens": {},
+  "index": [
+    {
+      "screen": "Components",
+      "id": "14008:583",
+      "section": null,
+      "reactions": 0
+    },
+    {
+      "screen": "Components / Outlanders",
+      "id": "14014:3858",
+      "section": null,
+      "reactions": 0
+    },
+    {
+      "screen": "Home / Desktop — 1440",
+      "id": "14014:4429",
+      "section": null,
+      "reactions": 0
+    },
+    {
+      "screen": "Components / Outlanders — Forms",
+      "id": "14018:4968",
+      "section": null,
+      "reactions": 0
+    },
+    {
+      "screen": "Gallery / Desktop — 1440",
+      "id": "14042:436",
+      "section": null,
+      "reactions": 0
+    },
+    {
+      "screen": "Gallery / Lightbox (interaction)",
+      "id": "14042:581",
+      "section": null,
+      "reactions": 0
+    },
+    {
+      "screen": "Product / Desktop — 1440",
+      "id": "14046:613",
+      "section": null,
+      "reactions": 0
+    }
+  ]
+}

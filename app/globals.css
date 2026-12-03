@@ -3,6 +3,7 @@
 @import "shadcn/tailwind.css";
 @import "../styles/tokens.generated.css";
 
+/* Kept so a future generated `.dark` block works without touching components. */
 @custom-variant dark (&:is(.dark *));
 
 @layer base {
@@ -10,9 +11,85 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans;
   }
   html {
-    @apply font-sans;
+    @apply scroll-pt-24 font-sans motion-safe:scroll-smooth;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ring;
+  }
+}
+
+/*
+ * Page transitions (React <ViewTransition> in PageMain). The old page leaves fast so it never competes; the new one
+ * rises in once it has gone. The header holds still as the anchor. Clicks pass through while it runs.
+ */
+::view-transition {
+  pointer-events: none;
+}
+::view-transition-old(.page-exit) {
+  animation: 160ms cubic-bezier(0.4, 0, 1, 1) both page-out;
+}
+::view-transition-new(.page-enter) {
+  animation: 420ms cubic-bezier(0.16, 1, 0.3, 1) 120ms both page-in;
+}
+::view-transition-group(site-header) {
+  animation: none;
+  z-index: 100;
+}
+::view-transition-old(site-header) {
+  display: none;
+}
+::view-transition-new(site-header) {
+  animation: none;
+}
+@keyframes page-out {
+  to {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+    filter: blur(4px);
+  }
+}
+
+/*
+ * Home sections rise into place as they scroll into view (every section after the hero). Scroll-driven, so it costs
+ * no script; browsers without it, and reduced motion, show the sections as they are.
+ */
+/* Home's header scrolls away with the hero, so a section opened from another page lands at the top like a glide does. */
+html:has(.reveal-sections) {
+  scroll-padding-top: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal-sections section ~ section > * {
+      animation: section-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 40%;
+    }
+  }
+  ::view-transition-old(.page-exit),
+  ::view-transition-new(.page-enter) {
+    will-change: opacity, transform;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+  }
+}
+@keyframes section-rise {
+  from {
+    opacity: 0;
+    transform: translateY(48px);
   }
 }

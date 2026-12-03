@@ -1,8 +1,8 @@
 "use client";
 
 import { QueryClientProvider } from "@tanstack/react-query";
-import { ThemeProvider } from "next-themes";
 import { Direction } from "radix-ui";
+import { BagProvider } from "@/context/BagContext";
 import { getQueryClient } from "@/lib/query-client";
 
 type ProvidersProps = {
@@ -10,15 +10,15 @@ type ProvidersProps = {
   children: React.ReactNode;
 };
 
-/** Every app-wide provider, in one place. */
+/** Every app-wide provider, in one place. Light only: no theme provider until the design has a dark theme. */
 export function Providers({ dir, children }: ProvidersProps) {
   const queryClient = getQueryClient();
 
   return (
     <QueryClientProvider client={queryClient}>
-      <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
-        <Direction.Provider dir={dir}>{children}</Direction.Provider>
-      </ThemeProvider>
+      <Direction.Provider dir={dir}>
+        <BagProvider>{children}</BagProvider>
+      </Direction.Provider>
     </QueryClientProvider>
   );
 }

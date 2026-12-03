@@ -1,0 +1,1170 @@
+{
+  "section": "components",
+  "file": "trekking hiking",
+  "fileKey": "CfCcFx7gB2w6bjjnSBOocW",
+  "exportedWith": "Figma AI Bridge Executor (scripts/export-design.mjs)",
+  "exportedAt": "2026-11-25T16:30:31.865Z",
+  "components": [
+    {
+      "name": "O/Button/Primary",
+      "id": "14014:3860",
+      "description": "",
+      "props": {},
+      "variants": [
+        {
+          "variant": "default",
+          "tree": {
+            "n": "O/Button/Primary",
+            "t": "component",
+            "w": 234,
+            "h": 52,
+            "layout": {
+              "dir": "row",
+              "gap": 10,
+              "pad": [
+                16,
+                26,
+                16,
+                26
+              ],
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "size": "HUG/HUG",
+            "radius": 2,
+            "fill": "#b4532a",
+            "kids": [
+              {
+                "n": "Label",
+                "t": "text",
+                "w": 153,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#ffffff",
+                  "align": "LEFT",
+                  "value": "Find a hike this week",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "SemiBold",
+                    "weight": 600,
+                    "size": 16,
+                    "lineHeight": 20,
+                    "letterSpacing": 0.1,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              },
+              {
+                "n": "Icon",
+                "t": "text",
+                "w": 19,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#ffffff",
+                  "align": "LEFT",
+                  "value": "→",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "SemiBold",
+                    "weight": 600,
+                    "size": 16,
+                    "lineHeight": 20,
+                    "letterSpacing": 0.1,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "O/Button/Dark",
+      "id": "14014:3863",
+      "description": "",
+      "props": {},
+      "variants": [
+        {
+          "variant": "default",
+          "tree": {
+            "n": "O/Button/Dark",
+            "t": "component",
+            "w": 228,
+            "h": 52,
+            "layout": {
+              "dir": "row",
+              "gap": 10,
+              "pad": [
+                16,
+                26,
+                16,
+                26
+              ],
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "size": "HUG/HUG",
+            "radius": 2,
+            "fill": "#17251f",
+            "kids": [
+              {
+                "n": "Label",
+                "t": "text",
+                "w": 147,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#f5f3ec",
+                  "align": "LEFT",
+                  "value": "View all expeditions",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "SemiBold",
+                    "weight": 600,
+                    "size": 16,
+                    "lineHeight": 20,
+                    "letterSpacing": 0.1,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              },
+              {
+                "n": "Icon",
+                "t": "text",
+                "w": 19,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#f5f3ec",
+                  "align": "LEFT",
+                  "value": "→",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "SemiBold",
+                    "weight": 600,
+                    "size": 16,
+                    "lineHeight": 20,
+                    "letterSpacing": 0.1,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "O/Button/Outline",
+      "id": "14014:3866",
+      "description": "",
+      "props": {},
+      "variants": [
+        {
+          "variant": "default",
+          "tree": {
+            "n": "O/Button/Outline",
+            "t": "component",
+            "w": 125,
+            "h": 54,
+            "layout": {
+              "dir": "row",
+              "gap": 10,
+              "pad": [
+                16,
+                26,
+                16,
+                26
+              ],
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "size": "HUG/HUG",
+            "radius": 2,
+            "stroke": "#17251f 1",
+            "kids": [
+              {
+                "n": "Label",
+                "t": "text",
+                "w": 71,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#17251f",
+                  "align": "LEFT",
+                  "value": "Notify me",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "SemiBold",
+                    "weight": 600,
+                    "size": 16,
+                    "lineHeight": 20,
+                    "letterSpacing": 0.1,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "O/Button/Join",
+      "id": "14014:3868",
+      "description": "",
+      "props": {},
+      "variants": [
+        {
+          "variant": "default",
+          "tree": {
+            "n": "O/Button/Join",
+            "t": "component",
+            "w": 70,
+            "h": 44,
+            "layout": {
+              "dir": "row",
+              "gap": 10,
+              "pad": [
+                12,
+                20,
+                12,
+                20
+              ],
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "size": "HUG/HUG",
+            "radius": 2,
+            "fill": "#17251f",
+            "kids": [
+              {
+                "n": "Label",
+                "t": "text",
+                "w": 30,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#f5f3ec",
+                  "align": "LEFT",
+                  "value": "Join",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "SemiBold",
+                    "weight": 600,
+                    "size": 15,
+                    "lineHeight": 20,
+                    "letterSpacing": 0.1,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "O/Button/Ghost light",
+      "id": "14014:3871",
+      "description": "",
+      "props": {},
+      "variants": [
+        {
+          "variant": "default",
+          "tree": {
+            "n": "O/Button/Ghost light",
+            "t": "component",
+            "w": 199,
+            "h": 54,
+            "layout": {
+              "dir": "row",
+              "gap": 10,
+              "pad": [
+                16,
+                26,
+                16,
+                26
+              ],
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "size": "HUG/HUG",
+            "radius": 2,
+            "stroke": "#f5f3ec 1",
+            "kids": [
+              {
+                "n": "Label",
+                "t": "text",
+                "w": 145,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#f5f3ec",
+                  "align": "LEFT",
+                  "value": "How the club works",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "SemiBold",
+                    "weight": 600,
+                    "size": 16,
+                    "lineHeight": 20,
+                    "letterSpacing": 0.1,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "O/Link/Arrow light",
+      "id": "14014:3873",
+      "description": "",
+      "props": {},
+      "variants": [
+        {
+          "variant": "default",
+          "tree": {
+            "n": "O/Link/Arrow light",
+            "t": "component",
+            "w": 179,
+            "h": 44,
+            "layout": {
+              "dir": "row",
+              "gap": 8,
+              "pad": [
+                12,
+                0,
+                12,
+                0
+              ],
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "size": "HUG/HUG",
+            "kids": [
+              {
+                "n": "Label",
+                "t": "text",
+                "w": 152,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#f5f3ec",
+                  "align": "LEFT",
+                  "value": "See the full calendar",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "SemiBold",
+                    "weight": 600,
+                    "size": 16,
+                    "lineHeight": 20,
+                    "letterSpacing": 0.1,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              },
+              {
+                "n": "Icon",
+                "t": "text",
+                "w": 19,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#f5f3ec",
+                  "align": "LEFT",
+                  "value": "→",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "SemiBold",
+                    "weight": 600,
+                    "size": 16,
+                    "lineHeight": 20,
+                    "letterSpacing": 0.1,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "O/Link/Arrow",
+      "id": "14014:3876",
+      "description": "",
+      "props": {},
+      "variants": [
+        {
+          "variant": "default",
+          "tree": {
+            "n": "O/Link/Arrow",
+            "t": "component",
+            "w": 129,
+            "h": 44,
+            "layout": {
+              "dir": "row",
+              "gap": 8,
+              "pad": [
+                12,
+                0,
+                12,
+                0
+              ],
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "size": "HUG/HUG",
+            "kids": [
+              {
+                "n": "Label",
+                "t": "text",
+                "w": 102,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#17251f",
+                  "align": "LEFT",
+                  "value": "Visit the store",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "SemiBold",
+                    "weight": 600,
+                    "size": 16,
+                    "lineHeight": 20,
+                    "letterSpacing": 0.1,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              },
+              {
+                "n": "Icon",
+                "t": "text",
+                "w": 19,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#17251f",
+                  "align": "LEFT",
+                  "value": "→",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "SemiBold",
+                    "weight": 600,
+                    "size": 16,
+                    "lineHeight": 20,
+                    "letterSpacing": 0.1,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "O/Grade",
+      "id": "14014:3879",
+      "description": "",
+      "props": {},
+      "variants": [
+        {
+          "variant": "default",
+          "tree": {
+            "n": "O/Grade",
+            "t": "component",
+            "w": 133,
+            "h": 22,
+            "layout": {
+              "dir": "row",
+              "gap": 10,
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "size": "HUG/HUG",
+            "kids": [
+              {
+                "n": "Meter",
+                "t": "frame",
+                "w": 57,
+                "h": 4,
+                "layout": {
+                  "dir": "row",
+                  "gap": 3,
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "size": "HUG/HUG",
+                "kids": [
+                  {
+                    "n": "Bar 1",
+                    "t": "frame",
+                    "w": 12,
+                    "h": 4,
+                    "size": "FIXED/FIXED",
+                    "fill": "#17251f"
+                  },
+                  {
+                    "n": "Bar 2",
+                    "t": "frame",
+                    "w": 12,
+                    "h": 4,
+                    "size": "FIXED/FIXED",
+                    "fill": "#17251f"
+                  },
+                  {
+                    "n": "Bar 3",
+                    "t": "frame",
+                    "w": 12,
+                    "h": 4,
+                    "size": "FIXED/FIXED",
+                    "fill": "#17251f"
+                  },
+                  {
+                    "n": "Bar 4",
+                    "t": "frame",
+                    "w": 12,
+                    "h": 4,
+                    "size": "FIXED/FIXED",
+                    "fill": "#17251f"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "text",
+                "w": 66,
+                "h": 22,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#17251f",
+                  "align": "LEFT",
+                  "value": "Moderate",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "Medium",
+                    "weight": 500,
+                    "size": 15,
+                    "lineHeight": 22,
+                    "letterSpacing": 0,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "O/Field/Input",
+      "id": "14014:3886",
+      "description": "",
+      "props": {},
+      "variants": [
+        {
+          "variant": "default",
+          "tree": {
+            "n": "O/Field/Input",
+            "t": "component",
+            "w": 360,
+            "h": 80,
+            "layout": {
+              "dir": "col",
+              "gap": 8,
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "size": "FIXED/HUG",
+            "kids": [
+              {
+                "n": "Label",
+                "t": "text",
+                "w": 89,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#f5f3ec",
+                  "align": "LEFT",
+                  "value": "Email address",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "SemiBold",
+                    "weight": 600,
+                    "size": 14,
+                    "lineHeight": 20,
+                    "letterSpacing": 0,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              },
+              {
+                "n": "Box",
+                "t": "frame",
+                "w": 360,
+                "h": 52,
+                "layout": {
+                  "dir": "row",
+                  "gap": 0,
+                  "pad": [
+                    0,
+                    16,
+                    0,
+                    16
+                  ],
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "size": "FILL/FIXED",
+                "radius": 2,
+                "fill": "#ffffff",
+                "stroke": "#7d847e 1",
+                "kids": [
+                  {
+                    "n": "Value",
+                    "t": "text",
+                    "w": 136,
+                    "h": 20,
+                    "size": "HUG/HUG",
+                    "text": {
+                      "style": null,
+                      "color": "#5e6b64",
+                      "align": "LEFT",
+                      "value": "you@example.com",
+                      "font": {
+                        "family": "Hanken Grotesk",
+                        "style": "Regular",
+                        "weight": 400,
+                        "size": 16,
+                        "lineHeight": 20,
+                        "letterSpacing": 0,
+                        "textCase": "ORIGINAL"
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "O/Field/Light Input",
+      "id": "14018:4970",
+      "description": "",
+      "props": {},
+      "variants": [
+        {
+          "variant": "default",
+          "tree": {
+            "n": "O/Field/Light Input",
+            "t": "component",
+            "w": 360,
+            "h": 108,
+            "layout": {
+              "dir": "col",
+              "gap": 8,
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "size": "FIXED/HUG",
+            "kids": [
+              {
+                "n": "Label",
+                "t": "text",
+                "w": 62,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#17251f",
+                  "align": "LEFT",
+                  "value": "Full name",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "SemiBold",
+                    "weight": 600,
+                    "size": 14,
+                    "lineHeight": 20,
+                    "letterSpacing": 0,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              },
+              {
+                "n": "Box",
+                "t": "frame",
+                "w": 360,
+                "h": 52,
+                "layout": {
+                  "dir": "row",
+                  "gap": 12,
+                  "pad": [
+                    0,
+                    16,
+                    0,
+                    16
+                  ],
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "size": "FILL/FIXED",
+                "radius": 2,
+                "fill": "#ffffff",
+                "stroke": "#7d847e 1",
+                "kids": [
+                  {
+                    "n": "Value",
+                    "t": "text",
+                    "w": 326,
+                    "h": 20,
+                    "size": "FILL/HUG",
+                    "text": {
+                      "style": null,
+                      "color": "#5e6b64",
+                      "align": "LEFT",
+                      "value": "As it should appear on your card",
+                      "font": {
+                        "family": "Hanken Grotesk",
+                        "style": "Regular",
+                        "weight": 400,
+                        "size": 16,
+                        "lineHeight": 20,
+                        "letterSpacing": 0,
+                        "textCase": "ORIGINAL"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "n": "Helper",
+                "t": "text",
+                "w": 71,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#4a5b52",
+                  "align": "LEFT",
+                  "value": "Helper text",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "Regular",
+                    "weight": 400,
+                    "size": 14,
+                    "lineHeight": 20,
+                    "letterSpacing": 0,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "O/Field/Light Select",
+      "id": "14018:4975",
+      "description": "",
+      "props": {},
+      "variants": [
+        {
+          "variant": "default",
+          "tree": {
+            "n": "O/Field/Light Select",
+            "t": "component",
+            "w": 360,
+            "h": 80,
+            "layout": {
+              "dir": "col",
+              "gap": 8,
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "size": "FIXED/HUG",
+            "kids": [
+              {
+                "n": "Label",
+                "t": "text",
+                "w": 77,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#17251f",
+                  "align": "LEFT",
+                  "value": "Blood group",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "SemiBold",
+                    "weight": 600,
+                    "size": 14,
+                    "lineHeight": 20,
+                    "letterSpacing": 0,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              },
+              {
+                "n": "Box",
+                "t": "frame",
+                "w": 360,
+                "h": 52,
+                "layout": {
+                  "dir": "row",
+                  "gap": 12,
+                  "pad": [
+                    0,
+                    16,
+                    0,
+                    16
+                  ],
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "size": "FILL/FIXED",
+                "radius": 2,
+                "fill": "#ffffff",
+                "stroke": "#7d847e 1",
+                "kids": [
+                  {
+                    "n": "Value",
+                    "t": "text",
+                    "w": 302,
+                    "h": 20,
+                    "size": "FILL/HUG",
+                    "text": {
+                      "style": null,
+                      "color": "#5e6b64",
+                      "align": "LEFT",
+                      "value": "Select",
+                      "font": {
+                        "family": "Hanken Grotesk",
+                        "style": "Regular",
+                        "weight": 400,
+                        "size": 16,
+                        "lineHeight": 20,
+                        "letterSpacing": 0,
+                        "textCase": "ORIGINAL"
+                      }
+                    }
+                  },
+                  {
+                    "n": "Chevron",
+                    "t": "vector",
+                    "w": 12,
+                    "h": 6,
+                    "size": "FIXED/FIXED",
+                    "stroke": "#17251f 1.5"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "O/Field/Light Textarea",
+      "id": "14018:4980",
+      "description": "",
+      "props": {},
+      "variants": [
+        {
+          "variant": "default",
+          "tree": {
+            "n": "O/Field/Light Textarea",
+            "t": "component",
+            "w": 360,
+            "h": 140,
+            "layout": {
+              "dir": "col",
+              "gap": 8,
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "size": "FIXED/HUG",
+            "kids": [
+              {
+                "n": "Label",
+                "t": "text",
+                "w": 256,
+                "h": 20,
+                "size": "HUG/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#17251f",
+                  "align": "LEFT",
+                  "value": "Medical conditions or allergies (optional)",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "SemiBold",
+                    "weight": 600,
+                    "size": 14,
+                    "lineHeight": 20,
+                    "letterSpacing": 0,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              },
+              {
+                "n": "Box",
+                "t": "frame",
+                "w": 360,
+                "h": 112,
+                "layout": {
+                  "dir": "row",
+                  "gap": 12,
+                  "pad": [
+                    14,
+                    16,
+                    14,
+                    16
+                  ],
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "size": "FILL/FIXED",
+                "radius": 2,
+                "fill": "#ffffff",
+                "stroke": "#7d847e 1",
+                "kids": [
+                  {
+                    "n": "Value",
+                    "t": "text",
+                    "w": 326,
+                    "h": 20,
+                    "size": "FILL/HUG",
+                    "text": {
+                      "style": null,
+                      "color": "#5e6b64",
+                      "align": "LEFT",
+                      "value": "e.g. asthma — carries an inhaler",
+                      "font": {
+                        "family": "Hanken Grotesk",
+                        "style": "Regular",
+                        "weight": 400,
+                        "size": 16,
+                        "lineHeight": 20,
+                        "letterSpacing": 0,
+                        "textCase": "ORIGINAL"
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "O/Checkbox/Off",
+      "id": "14018:4984",
+      "description": "",
+      "props": {},
+      "variants": [
+        {
+          "variant": "default",
+          "tree": {
+            "n": "O/Checkbox/Off",
+            "t": "component",
+            "w": 520,
+            "h": 22,
+            "layout": {
+              "dir": "row",
+              "gap": 14,
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "size": "FIXED/HUG",
+            "kids": [
+              {
+                "n": "Box",
+                "t": "frame",
+                "w": 22,
+                "h": 22,
+                "size": "FIXED/FIXED",
+                "radius": 3,
+                "stroke": "#17251f 1.5"
+              },
+              {
+                "n": "Label",
+                "t": "text",
+                "w": 484,
+                "h": 22,
+                "size": "FILL/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#17251f",
+                  "align": "LEFT",
+                  "value": "Label",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "Medium",
+                    "weight": 500,
+                    "size": 15,
+                    "lineHeight": 22,
+                    "letterSpacing": 0,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "O/Checkbox/On",
+      "id": "14018:4987",
+      "description": "",
+      "props": {},
+      "variants": [
+        {
+          "variant": "default",
+          "tree": {
+            "n": "O/Checkbox/On",
+            "t": "component",
+            "w": 520,
+            "h": 22,
+            "layout": {
+              "dir": "row",
+              "gap": 14,
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "size": "FIXED/HUG",
+            "kids": [
+              {
+                "n": "Box",
+                "t": "frame",
+                "w": 22,
+                "h": 22,
+                "layout": {
+                  "dir": "row",
+                  "gap": 0,
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "size": "FIXED/FIXED",
+                "radius": 3,
+                "fill": "#17251f",
+                "kids": [
+                  {
+                    "n": "Check",
+                    "t": "vector",
+                    "w": 12,
+                    "h": 9,
+                    "size": "FIXED/FIXED",
+                    "stroke": "#ffffff 2"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "text",
+                "w": 484,
+                "h": 22,
+                "size": "FILL/HUG",
+                "text": {
+                  "style": null,
+                  "color": "#17251f",
+                  "align": "LEFT",
+                  "value": "Label",
+                  "font": {
+                    "family": "Hanken Grotesk",
+                    "style": "Medium",
+                    "weight": 500,
+                    "size": 15,
+                    "lineHeight": 22,
+                    "letterSpacing": 0,
+                    "textCase": "ORIGINAL"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

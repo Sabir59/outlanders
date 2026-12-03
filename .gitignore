@@ -15,6 +15,7 @@
 
 # next.js
 /.next/
+/.next-e2e/
 /out/
 
 # production
@@ -32,6 +33,10 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+
+# form submissions and card photos (DATA_DIR) — personal data, never committed
+/.data
+/.data-e2e
 
 # vercel
 .vercel

@@ -8,7 +8,7 @@ const eslintConfig = defineConfig([
   ...nextTs,
   // eslint-config-next already registers the jsx-a11y plugin; this adds its full recommended rule set.
   { rules: jsxA11y.flatConfigs.recommended.rules },
-  globalIgnores([".next/**", "out/**", "build/**", "next-env.d.ts", "playwright-report/**", "test-results/**"]),
+  globalIgnores([".next/**", ".next-e2e/**","out/**", "build/**", "next-env.d.ts", "playwright-report/**", "test-results/**"]),
 ]);
 
 export default eslintConfig;

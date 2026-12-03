@@ -1,11 +1,13 @@
-# Build plan — Trekking & Hiking
+# Build plan — Outlanders Hiking & Trekking Club
 
-Stages 2+ are drafted from the brief only. After Phase 0, the plan is rewritten from `design/spec` (screens, components) before stage 2 starts.
+Rewritten from `design/spec` after Phase 0 (revision 1). Routes and gaps: `screens.md`; component map: `components.md`.
 
-1. **Foundation** — Next.js 16 + Tailwind v4 + shadcn (Radix), providers, env, query client, error/not-found pages, architecture tests, verify chain. *Done when:* `pnpm verify` is green.
-2. **Phase 0: design** — export the Figma file into `design/`, pass the gate, generate the theme, write `components.md` and `screens.md`. *Done when:* the gate passes and the theme check is green.
-3. **Primitives & shell** — shadcn primitives matched to the Figma components, header, navigation (every breakpoint), footer. *Done when:* `/dev/gallery` shows every variant and the shell matches the screenshots.
-4. **Public pages** — every designed screen, plus pages the design lacks for complete journeys (Design gaps: designer). *Done when:* screenshot comparison is done and the journey check passes.
-5. **Server backbone** — Postgres (`lib/db/`), single owner login, sessions, `proxy.ts`. *Done when:* the route handler tests pass (401/400/happy path).
-6. **Puck page builder** — blocks from the built sections, seed page data from the design, save API, `/edit` behind login. *Done when:* the e2e "edit → publish → visible" test passes.
-7. **Deploy-ready** — Dockerfile (standalone), `docs/app/deployment.md` for the Hostinger VPS recipe. *Done when:* the image builds and answers its health route.
+1. **Foundation** — done (stage 1).
+2. **Phase 0: design** — export, gate, theme, intake docs. *Done when:* the gate passes and the theme check is green.
+3. **Primitives & shell** — fonts, light-only providers, Button/ArrowLink/Grade/Input/NativeSelect/Checkbox/Field/Sheet/Dialog/QuantityStepper/TabsNav, header (desktop nav + mobile sheet), footer, `/dev/gallery`. *Done when:* every variant renders in `/dev/gallery` and the shell matches the screenshots.
+4. **Content & checkout core** — typed content (`content/`: activities, products, moments, site), the WhatsApp message helper (`lib/whatsapp.ts`, unit-tested; moved from `features/checkout/lib` in stage 5), the bag context. *Done when:* helper tests pass (encoding, long text, multi-line bag).
+5. **Public pages** — Home, Gallery + lightbox, Product; then the designed gaps: hikes calendar + activity page, training, membership, expeditions, store, bag, about, help, not-found. *Done when:* every link resolves (journey test) and the designed screens compare cleanly.
+6. **Forms backbone** — membership application, weekly-schedule subscribe, coming-soon notify: shared Zod schemas, BFF route handlers, server-side store. *Done when:* route handler tests cover 400 and the happy path.
+7. **Server backbone: Postgres + owner login** — `lib/db` (pg, forward-only migrations), disk fallback without `DATABASE_URL`, scrypt + signed `httpOnly` session, `verifySession()`, `proxy.ts`, sign-in page. *Done when:* the route tests cover a generic 401, the rate limit and a cross-origin 403.
+8. **Puck page builder** — Home blocks (Figma section names) + seed + renderer, save API behind the session, `/edit`. *Done when:* the schema tests pass, the publish API returns 401/400/200, and e2e sign in → edit → publish → live passes.
+9. **Deploy-ready** — Dockerfile (standalone, non-root, healthcheck), `/api/health`, `docs/app/deployment.md` (Hostinger VPS). *Done when:* the build passes; the image build is `blocked: no docker` if Docker isn't available.

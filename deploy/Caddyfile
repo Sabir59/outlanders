@@ -1,0 +1,9 @@
+# Replace with the club's domain; Caddy fetches and renews the certificate.
+example.org {
+	encode zstd gzip
+	request_body {
+		# Card photos are capped at 5 MB; leave room for the other fields.
+		max_size 6MB
+	}
+	reverse_proxy app:3000
+}

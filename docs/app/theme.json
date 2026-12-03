@@ -1,0 +1,465 @@
+{
+  "$comment": "Project theme map. The Figma file's variables and text styles belong to an earlier product (Newsreader/Amiri, mobile layout tokens) and are bound to no Outlanders layer, so the roles below name the raw values the Outlanders screens actually use. scripts/check-design.mjs fails if a hex here stops appearing in design/spec; scripts/generate-theme.mjs compiles this into styles/tokens.generated.css.",
+  "fonts": {
+    "heading": {
+      "family": "Bricolage Grotesque",
+      "cssVariable": "--font-bricolage"
+    },
+    "body": {
+      "family": "Hanken Grotesk",
+      "cssVariable": "--font-hanken"
+    }
+  },
+  "roles": {
+    "background": {
+      "hex": "#f5f3ec",
+      "use": "page canvas, header"
+    },
+    "foreground": {
+      "hex": "#17251f",
+      "use": "ink: headings, body on light"
+    },
+    "card": {
+      "hex": "#ffffff",
+      "use": "content panel (product, form card), inputs"
+    },
+    "card-foreground": {
+      "hex": "#17251f"
+    },
+    "popover": {
+      "hex": "#ffffff"
+    },
+    "popover-foreground": {
+      "hex": "#17251f"
+    },
+    "primary": {
+      "hex": "#b4532a",
+      "use": "rust CTA: O/Button/Primary, active counters, category tags"
+    },
+    "primary-foreground": {
+      "hex": "#ffffff"
+    },
+    "secondary": {
+      "hex": "#17251f",
+      "use": "O/Button/Join, O/Button/Dark, selected size"
+    },
+    "secondary-foreground": {
+      "hex": "#f5f3ec"
+    },
+    "muted": {
+      "hex": "#ece8de",
+      "use": "sand sections: weekly training, club rules, coming soon"
+    },
+    "muted-foreground": {
+      "hex": "#4a5b52",
+      "use": "supporting copy"
+    },
+    "accent": {
+      "hex": "#e2dccd",
+      "use": "empty grade bars, avatar, colour swatch"
+    },
+    "accent-foreground": {
+      "hex": "#17251f"
+    },
+    "destructive": {
+      "hex": "#b4532a",
+      "use": "Designed (not in Figma): form errors reuse the rust; always paired with text"
+    },
+    "border": {
+      "hex": "#d5d1c5",
+      "use": "hairlines, outline buttons on light"
+    },
+    "input": {
+      "hex": "#7d847e",
+      "use": "field outlines (O/Field Box stroke)"
+    },
+    "ring": {
+      "hex": "#17251f",
+      "use": "Designed (not in Figma): focus outline on light"
+    },
+    "surface": {
+      "hex": "#faf9f5",
+      "use": "lighter canvas: what's on, gallery"
+    },
+    "subtle-foreground": {
+      "hex": "#7d847e",
+      "use": "meta text, counters (large/UI only)"
+    },
+    "forest": {
+      "hex": "#1e3a2d",
+      "use": "forest panels: how to join, training days, member card"
+    },
+    "forest-foreground": {
+      "hex": "#f5f3ec"
+    },
+    "night": {
+      "hex": "#101a16",
+      "use": "go-further band, hero overlay card, lightbox"
+    },
+    "night-foreground": {
+      "hex": "#f5f3ec"
+    },
+    "on-dark-muted": {
+      "hex": "#b8bdb2",
+      "use": "supporting copy on forest/night"
+    },
+    "on-dark-border": {
+      "hex": "#33433c",
+      "use": "dividers on forest/night"
+    },
+    "highlight": {
+      "hex": "#eba57c",
+      "use": "peach accent on dark: Belong., next-up dates, step numbers"
+    }
+  },
+  "nearest": {
+    "#5e6b64": "muted-foreground",
+    "#0d1915": "night",
+    "#ffffff": "card"
+  },
+  "contrast": [
+    [
+      "foreground",
+      "background",
+      "text"
+    ],
+    [
+      "foreground",
+      "surface",
+      "text"
+    ],
+    [
+      "foreground",
+      "muted",
+      "text"
+    ],
+    [
+      "muted-foreground",
+      "background",
+      "text"
+    ],
+    [
+      "muted-foreground",
+      "surface",
+      "text"
+    ],
+    [
+      "muted-foreground",
+      "muted",
+      "text"
+    ],
+    [
+      "muted-foreground",
+      "card",
+      "text"
+    ],
+    [
+      "primary-foreground",
+      "primary",
+      "text"
+    ],
+    [
+      "primary",
+      "background",
+      "text",
+      "4.49:1, 0.01 short of AA: rust tags on the cream canvas. Kept as designed; flagged under Needs from you (darken the rust text one step in Figma)."
+    ],
+    [
+      "primary",
+      "surface",
+      "text"
+    ],
+    [
+      "secondary-foreground",
+      "secondary",
+      "text"
+    ],
+    [
+      "forest-foreground",
+      "forest",
+      "text"
+    ],
+    [
+      "night-foreground",
+      "night",
+      "text"
+    ],
+    [
+      "on-dark-muted",
+      "forest",
+      "text"
+    ],
+    [
+      "on-dark-muted",
+      "night",
+      "text"
+    ],
+    [
+      "highlight",
+      "forest",
+      "text"
+    ],
+    [
+      "highlight",
+      "night",
+      "text"
+    ],
+    [
+      "subtle-foreground",
+      "background",
+      "large"
+    ],
+    [
+      "input",
+      "card",
+      "ui"
+    ],
+    [
+      "ring",
+      "background",
+      "ui"
+    ]
+  ],
+  "radius": {
+    "sm": 2,
+    "md": 3,
+    "lg": 4
+  },
+  "containers": {
+    "page": 1440,
+    "prose": 640
+  },
+  "zIndex": {
+    "nav": 40,
+    "overlay": 50
+  },
+  "shadows": {},
+  "textStyles": {
+    "display/2xl": {
+      "font": "heading",
+      "weight": 700,
+      "size": 104,
+      "lineHeight": 100,
+      "letterSpacing": -3.6,
+      "sample": "Get outside."
+    },
+    "display/xl": {
+      "font": "heading",
+      "weight": 700,
+      "size": 60,
+      "lineHeight": 62,
+      "letterSpacing": -1.8,
+      "sample": "Join a hike this week."
+    },
+    "display/lg": {
+      "font": "heading",
+      "weight": 700,
+      "size": 44,
+      "lineHeight": 44,
+      "letterSpacing": -1,
+      "sample": "7 (date)"
+    },
+    "display/md": {
+      "font": "heading",
+      "weight": 700,
+      "size": 40,
+      "lineHeight": 44,
+      "letterSpacing": -1,
+      "sample": "Apply for membership; Outlanders Club Tee (38)"
+    },
+    "display/sm": {
+      "font": "heading",
+      "weight": 700,
+      "size": 34,
+      "lineHeight": 38,
+      "letterSpacing": -1,
+      "sample": "5:30 pm"
+    },
+    "title/lg": {
+      "font": "heading",
+      "weight": 600,
+      "size": 26,
+      "lineHeight": 32,
+      "letterSpacing": -0.4,
+      "sample": "Club rules"
+    },
+    "title/md": {
+      "font": "heading",
+      "weight": 600,
+      "size": 24,
+      "lineHeight": 30,
+      "letterSpacing": -0.4,
+      "sample": "Evening training hike"
+    },
+    "title/sm": {
+      "font": "heading",
+      "weight": 600,
+      "size": 22,
+      "lineHeight": 28,
+      "letterSpacing": -0.3,
+      "sample": "Day trip: Mushkpuri Top; quote (21)"
+    },
+    "title/xs": {
+      "font": "heading",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "sample": "photo captions (16–20)"
+    },
+    "wordmark": {
+      "font": "heading",
+      "weight": 800,
+      "size": 22,
+      "lineHeight": 24,
+      "letterSpacing": 1.2,
+      "sample": "OUTLANDERS"
+    },
+    "wordmark/sm": {
+      "font": "heading",
+      "weight": 800,
+      "size": 18,
+      "lineHeight": 20,
+      "letterSpacing": 1.2,
+      "sample": "OUTLANDERS (member card)"
+    },
+    "body/xl": {
+      "font": "body",
+      "weight": 400,
+      "size": 21,
+      "lineHeight": 32,
+      "letterSpacing": 0,
+      "sample": "hero lede"
+    },
+    "body/lg": {
+      "font": "body",
+      "weight": 400,
+      "size": 18,
+      "lineHeight": 28,
+      "letterSpacing": 0,
+      "sample": "section intros"
+    },
+    "body/md": {
+      "font": "body",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "sample": "step descriptions"
+    },
+    "body/sm": {
+      "font": "body",
+      "weight": 400,
+      "size": 15,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "sample": "footer links"
+    },
+    "body/xs": {
+      "font": "body",
+      "weight": 400,
+      "size": 14,
+      "lineHeight": 20,
+      "letterSpacing": 0,
+      "sample": "meta on dark"
+    },
+    "caption": {
+      "font": "body",
+      "weight": 400,
+      "size": 13,
+      "lineHeight": 20,
+      "letterSpacing": 0,
+      "sample": "counters, footnotes"
+    },
+    "ui/md": {
+      "font": "body",
+      "weight": 500,
+      "size": 15,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "sample": "row meta, checkbox labels"
+    },
+    "ui/sm": {
+      "font": "body",
+      "weight": 500,
+      "size": 14,
+      "lineHeight": 20,
+      "letterSpacing": 0,
+      "sample": "breadcrumb"
+    },
+    "nav": {
+      "font": "body",
+      "weight": 500,
+      "size": 15,
+      "lineHeight": 20,
+      "letterSpacing": 0.1,
+      "sample": "header links"
+    },
+    "label/lg": {
+      "font": "body",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "sample": "Training hike"
+    },
+    "button": {
+      "font": "body",
+      "weight": 600,
+      "size": 16,
+      "lineHeight": 20,
+      "letterSpacing": 0.1,
+      "sample": "O/Button/*, O/Link/Arrow labels"
+    },
+    "label/md": {
+      "font": "body",
+      "weight": 600,
+      "size": 15,
+      "lineHeight": 20,
+      "letterSpacing": 0.1,
+      "sample": "buttons, links, tabs"
+    },
+    "label/sm": {
+      "font": "body",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 20,
+      "letterSpacing": 0,
+      "sample": "field labels"
+    },
+    "price": {
+      "font": "body",
+      "weight": 600,
+      "size": 15,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "sample": "Rs 500"
+    },
+    "price/lg": {
+      "font": "body",
+      "weight": 600,
+      "size": 24,
+      "lineHeight": 30,
+      "letterSpacing": 0,
+      "sample": "Rs 2,800"
+    },
+    "overline": {
+      "font": "body",
+      "weight": 600,
+      "size": 13,
+      "lineHeight": 16,
+      "letterSpacing": 1.4,
+      "textCase": "UPPER",
+      "sample": "What's on"
+    },
+    "overline/sm": {
+      "font": "body",
+      "weight": 600,
+      "size": 11,
+      "lineHeight": 14,
+      "letterSpacing": 1.6,
+      "textCase": "UPPER",
+      "sample": "Hiking & Trekking Club"
+    }
+  }
+}

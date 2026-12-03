@@ -1,0 +1,260 @@
+{
+  "section": "photos",
+  "file": "trekking hiking",
+  "fileKey": "CfCcFx7gB2w6bjjnSBOocW",
+  "exportedWith": "Figma AI Bridge Executor (scripts/export-design.mjs)",
+  "exportedAt": "2026-11-25T16:31:19.083Z",
+  "photos": [
+    {
+      "hash": "cd6793e7e79c55592e750781e94bfe3dc315df29",
+      "name": "home-hero",
+      "size": [
+        1440,
+        920
+      ],
+      "usedIn": [
+        "01 H01 Home › Hero",
+        "04 S01 Product › Content › Product › Gallery › Thumbnails › Thumb / On the trail"
+      ],
+      "original": [
+        1200,
+        1600
+      ],
+      "file": "home-hero@2x.jpg"
+    },
+    {
+      "hash": "898dc1bf09d9f1b24ecba16e19cf7f82b899ddbc",
+      "name": "sunday-morning-hike-margalla-hills",
+      "size": [
+        411,
+        620
+      ],
+      "usedIn": [
+        "01 H01 Home › Gallery › Grid › Column / A › Cell / 01 › Photo / Sunday morning hike, Margalla Hills",
+        "02 G01 Gallery › Content › Grid › Column / B › Cell / 06 › Photo / Sunday morning hike, Margalla Hills"
+      ],
+      "original": [
+        1200,
+        801
+      ],
+      "file": "sunday-morning-hike-margalla-hills@2x.jpg"
+    },
+    {
+      "hash": "83337372bacbfbf5ccf7bcfb849849f1ffec6df0",
+      "name": "lunch-stop-murree-the-galyat",
+      "size": [
+        411,
+        298
+      ],
+      "usedIn": [
+        "01 H01 Home › Gallery › Grid › Column / A › Cell / 02 › Photo / Lunch stop, Murree & the Galyat",
+        "02 G01 Gallery › Content › Grid › Column / A › Cell / 02 › Photo / Lunch stop, Murree & the Galyat"
+      ],
+      "original": [
+        1200,
+        800
+      ],
+      "file": "lunch-stop-murree-the-galyat@2x.jpg"
+    },
+    {
+      "hash": "061dd9c544b96b0bf3fbe0aa3e15d26d44b6fee7",
+      "name": "evening-training-hike-trail-5",
+      "size": [
+        411,
+        460
+      ],
+      "usedIn": [
+        "01 H01 Home › Gallery › Grid › Column / B › Cell / 03 › Photo / Evening training hike, Trail 5",
+        "02 G01 Gallery › Content › Grid › Column / B › Cell / 04 › Photo / Evening training hike, Trail 5"
+      ],
+      "original": [
+        1200,
+        800
+      ],
+      "file": "evening-training-hike-trail-5@2x.jpg"
+    },
+    {
+      "hash": "2b47445295fe2e1ed02723861c2abefa0114c3d2",
+      "name": "summit-morning-miranjani",
+      "size": [
+        900,
+        600
+      ],
+      "usedIn": [
+        "01 H01 Home › Gallery › Grid › Column / C › Cell / 05 › Photo / Summit morning, Miranjani",
+        "02 G01 Gallery › Content › Grid › Column / B › Cell / 05 › Photo / Summit morning, Miranjani",
+        "03 G02 Gallery Lightbox › Image"
+      ],
+      "original": [
+        1200,
+        800
+      ],
+      "file": "summit-morning-miranjani@2x.jpg"
+    },
+    {
+      "hash": "537b9bfdc3b18a4d19cd6b535f6def1bc560bfb5",
+      "name": "basecamp-rakaposhi",
+      "size": [
+        411,
+        338
+      ],
+      "usedIn": [
+        "01 H01 Home › Gallery › Grid › Column / C › Cell / 06 › Photo / Basecamp, Rakaposhi",
+        "02 G01 Gallery › Content › Grid › Column / A › Cell / 03 › Photo / Basecamp, Rakaposhi"
+      ],
+      "original": [
+        1200,
+        800
+      ],
+      "file": "basecamp-rakaposhi@2x.jpg"
+    },
+    {
+      "hash": "738aee72e224ca32f19fcae19e278a71d109f6e3",
+      "name": "group-crossing-the-baltoro-glacier",
+      "size": [
+        1440,
+        620
+      ],
+      "usedIn": [
+        "01 H01 Home › Go further › Image / Group crossing the Baltoro Glacier"
+      ],
+      "original": [
+        512,
+        286
+      ],
+      "file": "group-crossing-the-baltoro-glacier@2x.jpg"
+    },
+    {
+      "hash": "33144d1a10b7c5c850b7ff883eafaef7a1211e26",
+      "name": "outlanders-trail-bottle-image",
+      "size": [
+        302,
+        360
+      ],
+      "usedIn": [
+        "01 H01 Home › Store › Products › Product / Outlanders Trail Bottle › Image"
+      ],
+      "original": [
+        800,
+        1000
+      ],
+      "file": "outlanders-trail-bottle-image@2x.jpg"
+    },
+    {
+      "hash": "4fa1fae8d94d618163a9308ad280733e71eaafd9",
+      "name": "outlanders-club-tee-image",
+      "size": [
+        600,
+        600
+      ],
+      "usedIn": [
+        "01 H01 Home › Store › Products › Product / Outlanders Club Tee › Image",
+        "04 S01 Product › Content › Product › Gallery › Main image",
+        "04 S01 Product › Content › Product › Gallery › Thumbnails › Thumb / Flat lay (active)",
+        "04 S01 Product › Content › Product › Gallery › Thumbnails › Thumb / Stone colourway"
+      ],
+      "original": [
+        800,
+        533
+      ],
+      "file": "outlanders-club-tee-image@2x.jpg"
+    },
+    {
+      "hash": "5f65bce6e224bff7fdf4ea81e94b6c4ca107ceef",
+      "name": "trail-daypack-22l-image",
+      "size": [
+        302,
+        360
+      ],
+      "usedIn": [
+        "01 H01 Home › Store › Products › Product / Trail Daypack 22L › Image"
+      ],
+      "original": [
+        800,
+        530
+      ],
+      "file": "trail-daypack-22l-image@2x.jpg"
+    },
+    {
+      "hash": "cfa994d1caf89ffd3fb24fa14d5a65d58d72ff4e",
+      "name": "trekking-poles-image",
+      "size": [
+        302,
+        360
+      ],
+      "usedIn": [
+        "01 H01 Home › Store › Products › Product / Trekking Poles › Image"
+      ],
+      "original": [
+        800,
+        600
+      ],
+      "file": "trekking-poles-image@2x.jpg"
+    },
+    {
+      "hash": "ffd441bc9ae3e678da4631fc942ab407d81bc271",
+      "name": "gallery-hero",
+      "size": [
+        1440,
+        560
+      ],
+      "usedIn": [
+        "02 G01 Gallery › Hero",
+        "02 G01 Gallery › Content › Grid › Column / C › Cell / 09 › Photo / Ridge line, golden hour"
+      ],
+      "original": [
+        1600,
+        1067
+      ],
+      "file": "gallery-hero@2x.jpg"
+    },
+    {
+      "hash": "5ce1349c64b2608e637af4a9f3ec0cd41ee97105",
+      "name": "first-light-trail-3",
+      "size": [
+        411,
+        458
+      ],
+      "usedIn": [
+        "02 G01 Gallery › Content › Grid › Column / A › Cell / 01 › Photo / First light, Trail 3"
+      ],
+      "original": [
+        1000,
+        750
+      ],
+      "file": "first-light-trail-3@2x.jpg"
+    },
+    {
+      "hash": "e7bf06c2199b9d0bfbac3d22266262f1107bc5aa",
+      "name": "valley-trail-murree-the-galyat",
+      "size": [
+        411,
+        298
+      ],
+      "usedIn": [
+        "02 G01 Gallery › Content › Grid › Column / C › Cell / 07 › Photo / Valley trail, Murree & the Galyat"
+      ],
+      "original": [
+        1000,
+        667
+      ],
+      "file": "valley-trail-murree-the-galyat@2x.jpg"
+    },
+    {
+      "hash": "fc0d08ebe31bb0fb6c7e0c7f11ea0ba274ef918e",
+      "name": "evening-group-trail-3",
+      "size": [
+        411,
+        418
+      ],
+      "usedIn": [
+        "02 G01 Gallery › Content › Grid › Column / C › Cell / 08 › Photo / Evening group, Trail 3"
+      ],
+      "original": [
+        1000,
+        1500
+      ],
+      "file": "evening-group-trail-3@2x.jpg"
+    }
+  ]
+}

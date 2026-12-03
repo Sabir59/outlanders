@@ -1,0 +1,44 @@
+# Production on the VPS: the app and Postgres behind Caddy (automatic HTTPS). Env files live on the server only.
+services:
+  app:
+    image: outlanders:${APP_TAG:-latest}
+    restart: unless-stopped
+    env_file: .env.production
+    volumes:
+      - outlanders-data:/data
+    expose:
+      - "3000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    env_file: .env.db
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - app
+
+volumes:
+  outlanders-data:
+  postgres-data:
+  caddy-data:
+  caddy-config:

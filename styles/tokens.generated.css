@@ -1,7 +1,6 @@
 /*
- * GENERATED — don't edit. Rewritten by scripts/generate-theme.mjs from design/spec.
- * PLACEHOLDER: no design export yet, so these are shadcn's neutral defaults. The first
- * design export replaces every value here; nothing in this file is a design decision.
+ * GENERATED — don't edit. Rewritten by scripts/generate-theme.mjs from docs/app/theme.json (values traced to design/spec).
+ * Light only: the design has no dark theme. A dark design adds a `.dark` block here and nothing else changes.
  */
 
 @theme inline {
@@ -23,56 +22,285 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --font-sans: var(--font-body);
-  --font-heading: var(--font-body);
-  --radius-sm: calc(var(--radius) * 0.6);
-  --radius-md: calc(var(--radius) * 0.8);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) * 1.4);
-  --radius-2xl: calc(var(--radius) * 1.8);
-  --radius-3xl: calc(var(--radius) * 2.2);
-  --radius-4xl: calc(var(--radius) * 2.6);
+  --color-surface: var(--surface);
+  --color-subtle-foreground: var(--subtle-foreground);
+  --color-forest: var(--forest);
+  --color-forest-foreground: var(--forest-foreground);
+  --color-night: var(--night);
+  --color-night-foreground: var(--night-foreground);
+  --color-on-dark-muted: var(--on-dark-muted);
+  --color-on-dark-border: var(--on-dark-border);
+  --color-highlight: var(--highlight);
+  --font-sans: var(--font-hanken);
+  --font-heading: var(--font-bricolage);
+  --radius-sm: 0.125rem;
+  --radius-md: 0.1875rem;
+  --radius-lg: 0.25rem;
+  --container-page: 90rem;
+  --container-prose: 40rem;
+}
+
+@utility z-nav {
+  z-index: 40;
+}
+
+@utility z-overlay {
+  z-index: 50;
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --radius: 0.25rem;
+  --background: #f5f3ec;
+  --foreground: #17251f;
+  --card: #ffffff;
+  --card-foreground: #17251f;
+  --popover: #ffffff;
+  --popover-foreground: #17251f;
+  --primary: #b4532a;
+  --primary-foreground: #ffffff;
+  --secondary: #17251f;
+  --secondary-foreground: #f5f3ec;
+  --muted: #ece8de;
+  --muted-foreground: #4a5b52;
+  --accent: #e2dccd;
+  --accent-foreground: #17251f;
+  --destructive: #b4532a;
+  --border: #d5d1c5;
+  --input: #7d847e;
+  --ring: #17251f;
+  --surface: #faf9f5;
+  --subtle-foreground: #7d847e;
+  --forest: #1e3a2d;
+  --forest-foreground: #f5f3ec;
+  --night: #101a16;
+  --night-foreground: #f5f3ec;
+  --on-dark-muted: #b8bdb2;
+  --on-dark-border: #33433c;
+  --highlight: #eba57c;
 }
 
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
+@utility text-display-2xl {
+  font-family: var(--font-heading);
+  font-size: 6.5rem;
+  line-height: 6.25rem;
+  font-weight: 700;
+  letter-spacing: -0.0346em;
+}
+
+@utility text-display-xl {
+  font-family: var(--font-heading);
+  font-size: 3.75rem;
+  line-height: 3.875rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+@utility text-display-lg {
+  font-family: var(--font-heading);
+  font-size: 2.75rem;
+  line-height: 2.75rem;
+  font-weight: 700;
+  letter-spacing: -0.0227em;
+}
+
+@utility text-display-md {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  line-height: 2.75rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+@utility text-display-sm {
+  font-family: var(--font-heading);
+  font-size: 2.125rem;
+  line-height: 2.375rem;
+  font-weight: 700;
+  letter-spacing: -0.0294em;
+}
+
+@utility text-title-lg {
+  font-family: var(--font-heading);
+  font-size: 1.625rem;
+  line-height: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.0154em;
+}
+
+@utility text-title-md {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  line-height: 1.875rem;
+  font-weight: 600;
+  letter-spacing: -0.0167em;
+}
+
+@utility text-title-sm {
+  font-family: var(--font-heading);
+  font-size: 1.375rem;
+  line-height: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.0136em;
+}
+
+@utility text-title-xs {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+@utility text-wordmark {
+  font-family: var(--font-heading);
+  font-size: 1.375rem;
+  line-height: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 0.0545em;
+}
+
+@utility text-wordmark-sm {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  line-height: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 0.0667em;
+}
+
+@utility text-body-xl {
+  font-family: var(--font-sans);
+  font-size: 1.3125rem;
+  line-height: 2rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+@utility text-body-lg {
+  font-family: var(--font-sans);
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+@utility text-body-md {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+@utility text-body-sm {
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  line-height: 1.375rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+@utility text-body-xs {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+@utility text-caption {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+@utility text-ui-md {
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  line-height: 1.375rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+@utility text-ui-sm {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+@utility text-nav {
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.0067em;
+}
+
+@utility text-label-lg {
+  font-family: var(--font-sans);
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+@utility text-button {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.0063em;
+}
+
+@utility text-label-md {
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.0067em;
+}
+
+@utility text-label-sm {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+@utility text-price {
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  line-height: 1.375rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+@utility text-price-lg {
+  font-family: var(--font-sans);
+  font-size: 1.5rem;
+  line-height: 1.875rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+@utility text-overline {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  line-height: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.1077em;
+  text-transform: uppercase;
+}
+
+@utility text-overline-sm {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  line-height: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.1455em;
+  text-transform: uppercase;
 }

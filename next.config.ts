@@ -10,8 +10,13 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  // Playwright runs its own dev server next to yours; a separate folder keeps them apart.
+  distDir: process.env.NEXT_DIST_DIR || ".next",
   output: "standalone",
   poweredByHeader: false,
+  // Every photo is already a WebP ≤ 200 KB (assets/photos, and uploads are shrunk in the browser), so they're served
+  // as they are: no resizing on the host, which keeps Vercel's free image-optimisation quota untouched.
+  images: { unoptimized: true },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
@@ -24,6 +29,15 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
+  },
+  // These pages became sections of Home (2026-12-02); old links and shared messages land on the section instead.
+  async redirects() {
+    return [
+      { source: "/training", destination: "/#training", permanent: false },
+      { source: "/membership", destination: "/#membership", permanent: false },
+      { source: "/expeditions", destination: "/#expeditions", permanent: false },
+      { source: "/about", destination: "/#the-club", permanent: false },
+    ];
   },
 };
 
